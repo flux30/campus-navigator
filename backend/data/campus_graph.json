@@ -1,0 +1,39 @@
+{
+  "nodes": {
+    "Main Gate": [0, 0],
+    "Library": [400, 50],
+    "Lecture Hall": [350, 300],
+    "Canteen": [650, 100],
+    "Admin Block": [750, 350],
+    "Sports Complex": [200, 500],
+    "IT Block": [500, 450],
+    "Hostel": [850, 200],
+    "Lab Complex": [100, 300],
+    "Auditorium": [600, 500]
+  },
+  "edges": [
+    ["Main Gate", "Library", 400],
+    ["Main Gate", "Lecture Hall", 450],
+    ["Main Gate", "Sports Complex", 520],
+    ["Main Gate", "Lab Complex", 320],
+    ["Library", "Lecture Hall", 280],
+    ["Library", "Canteen", 300],
+    ["Library", "IT Block", 420],
+    ["Lecture Hall", "Canteen", 380],
+    ["Lecture Hall", "IT Block", 200],
+    ["Lecture Hall", "Sports Complex", 350],
+    ["Lecture Hall", "Lab Complex", 250],
+    ["Canteen", "Admin Block", 320],
+    ["Canteen", "Hostel", 280],
+    ["Canteen", "IT Block", 240],
+    ["Admin Block", "IT Block", 280],
+    ["Admin Block", "Hostel", 180],
+    ["Admin Block", "Auditorium", 220],
+    ["IT Block", "Sports Complex", 340],
+    ["IT Block", "Hostel", 400],
+    ["IT Block", "Auditorium", 180],
+    ["Sports Complex", "Lab Complex", 280],
+    ["Sports Complex", "Auditorium", 420],
+    ["Lab Complex", "Auditorium", 450]
+  ]
+}

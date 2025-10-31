@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Intelligent Campus Assistant - AI-powered pathfinding">
+    <meta name="theme-color" content="#0F0F11">
+    
+    <title>Campus Navigator - AI Path Optimization</title>
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    
+    <link rel="stylesheet" href="styles/style.css">
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🧭</text></svg>">
+</head>
+<body>
+    <div class="header">
+        <div class="container">
+            <div class="logo-glow"></div>
+            <h1 class="header-title">
+                <span class="title-main">Campus</span>
+                <span class="title-accent">Navigator</span>
+            </h1>
+            <p class="header-subtitle">AI-Powered Path Optimization</p>
+        </div>
+    </div>
+
+    <main class="main-content">
+        <div class="container">
+            
+            <!-- Controls Section -->
+            <section class="controls-section">
+                <div class="card">
+                    <h2 class="section-title">Route Configuration</h2>
+                    
+                    <div class="input-grid">
+                        <div class="input-group">
+                            <label for="start">Starting Point</label>
+                            <select id="start" class="custom-select">
+                                <option value="">Select location...</option>
+                            </select>
+                        </div>
+                        
+                        <div class="input-group">
+                            <label for="goal">Destination</label>
+                            <select id="goal" class="custom-select">
+                                <option value="">Select location...</option>
+                            </select>
+                        </div>
+                        
+                        <div class="input-group">
+                            <label for="algorithm">Algorithm</label>
+                            <select id="algorithm" class="custom-select">
+                                <option value="astar">A* (Optimal)</option>
+                                <option value="bfs">BFS (Fewest Hops)</option>
+                                <option value="dfs">DFS (Exploratory)</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <!-- Intermediate Points -->
+                    <div class="intermediate-section">
+                        <button id="addIntermediateBtn" class="btn-tertiary">+ Add Intermediate Point</button>
+                        <div id="intermediateContainer"></div>
+                    </div>
+                    
+                    <div class="button-group">
+                        <button id="findPathBtn" class="btn-primary">
+                            <span>🎯 Find Path</span>
+                        </button>
+                    </div>
+                    
+                    <div class="conditions-panel">
+                        <div class="conditions-title">Live Campus Conditions</div>
+                        <div class="conditions-grid" id="conditionsDisplay"></div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Map Section -->
+            <section class="map-section">
+                <div class="card">
+                    <h2 class="section-title">Campus Map</h2>
+                    <div class="map-container">
+                        <canvas id="mapCanvas"></canvas>
+                        <div class="map-overlay" id="mapOverlay">
+                            <div class="loader"></div>
+                            <p>Initializing map...</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Results Section -->
+            <section class="results-section" id="resultsSection" style="display: none;">
+                <div class="card">
+                    <h2 class="section-title">Route Analysis</h2>
+                    
+                    <div class="results-header">
+                        <div class="stat-card">
+                            <div class="stat-icon">📍</div>
+                            <div class="stat-label">Segments</div>
+                            <div class="stat-value" id="pathSegments">-</div>
+                        </div>
+                        
+                        <div class="stat-card">
+                            <div class="stat-icon">📏</div>
+                            <div class="stat-label">Distance</div>
+                            <div class="stat-value" id="totalDistance">-</div>
+                        </div>
+                        
+                        <div class="stat-card">
+                            <div class="stat-icon">⏱️</div>
+                            <div class="stat-label">Est. Time</div>
+                            <div class="stat-value" id="estimatedTime">-</div>
+                        </div>
+                        
+                        <div class="stat-card">
+                            <div class="stat-icon">⚡</div>
+                            <div class="stat-label">Adjusted Cost</div>
+                            <div class="stat-value" id="totalCost">-</div>
+                        </div>
+                        
+                        <div class="stat-card">
+                            <div class="stat-icon">🤖</div>
+                            <div class="stat-label">Algorithm</div>
+                            <div class="stat-value" id="algorithmUsed">-</div>
+                        </div>
+                    </div>
+
+                    <div class="path-display">
+                        <h3>Recommended Route</h3>
+                        <div class="path-visualization" id="pathVisualization"></div>
+                    </div>
+                    
+                    <div class="reasoning-panel" id="reasoningPanel"></div>
+                    <div class="metrics-panel" id="metricsPanel"></div>
+                </div>
+            </section>
+
+        </div>
+    </main>
+
+    <footer class="footer">
+        <p>© 2025 Campus Navigator | AI-Powered Navigation</p>
+    </footer>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+    <script src="js/animations.js"></script>
+    <script src="js/graph.js"></script>
+    <script src="js/main.js"></script>
+</body>
+</html>

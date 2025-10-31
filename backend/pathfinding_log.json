@@ -1,0 +1,101 @@
+[
+  {
+    "method": "A*",
+    "start": "Auditorium",
+    "goal": "Hostel",
+    "algorithm": "astar",
+    "path_found": true,
+    "cost": 520.0,
+    "timestamp": "2025-10-31 16:21:59.743772"
+  },
+  {
+    "method": "A*",
+    "start": "Auditorium",
+    "goal": "Lab Complex",
+    "algorithm": "astar",
+    "path_found": true,
+    "cost": 760.5,
+    "timestamp": "2025-10-31 16:22:33.028689"
+  },
+  {
+    "method": "A*",
+    "start": "IT Block",
+    "goal": "Auditorium",
+    "algorithm": "astar",
+    "path_found": true,
+    "cost": 351.0,
+    "timestamp": "2025-10-31 16:30:46.213718"
+  },
+  {
+    "method": "A*",
+    "start": "IT Block",
+    "goal": "Library",
+    "algorithm": "astar",
+    "path_found": true,
+    "cost": 873.6,
+    "timestamp": "2025-10-31 16:31:05.571149"
+  },
+  {
+    "method": "BFS",
+    "start": "IT Block",
+    "goal": "Hostel",
+    "algorithm": "bfs",
+    "path_found": true,
+    "cost": 1,
+    "timestamp": "2025-10-31 16:32:17.423421"
+  },
+  {
+    "method": "DFS",
+    "start": "IT Block",
+    "goal": "Hostel",
+    "algorithm": "dfs",
+    "path_found": true,
+    "cost": 6,
+    "timestamp": "2025-10-31 16:32:23.427505"
+  },
+  {
+    "method": "ASTAR",
+    "start": "Hostel",
+    "goal": "Canteen",
+    "algorithm": "astar",
+    "path_found": true,
+    "cost": 509.6,
+    "timestamp": "2025-10-31 16:41:56.070550"
+  },
+  {
+    "method": "ASTAR",
+    "start": "Hostel",
+    "goal": "Canteen",
+    "algorithm": "astar",
+    "path_found": true,
+    "cost": 3135.6,
+    "timestamp": "2025-10-31 16:42:16.636793"
+  },
+  {
+    "method": "BFS",
+    "start": "Hostel",
+    "goal": "Canteen",
+    "algorithm": "bfs",
+    "path_found": true,
+    "cost": 509.6,
+    "timestamp": "2025-10-31 16:42:59.696572"
+  },
+  {
+    "method": "BFS",
+    "start": "Hostel",
+    "goal": "Lecture Hall",
+    "algorithm": "bfs",
+    "path_found": true,
+    "cost": 1843.4,
+    "timestamp": "2025-10-31 16:43:10.600750"
+  },
+  {
+    "method": "BFS",
+    "start": "Hostel",
+    "goal": "Main Gate",
+    "algorithm": "bfs",
+    "path_found": true,
+    "cost": 1757.6,
+    "timestamp": "2025-10-31 16:43:23.057626"
+  }
+]

@@ -1,0 +1,47 @@
+# ========================================
+# Intelligent Campus Assistant
+# Requirements File
+# Python 3.9+ Required
+# ========================================
+
+# Web Framework
+Flask==3.0.0
+Flask-CORS==4.0.0
+Werkzeug==3.0.1
+
+# Graph & Path Finding Algorithms
+networkx==3.2.1
+
+# Data Processing & Scientific Computing
+numpy==1.26.2
+pandas==2.1.4
+
+# Visualization (for Jupyter notebooks)
+matplotlib==3.8.2
+seaborn==0.13.0
+
+# Jupyter Notebooks (for simulations)
+jupyter==1.0.0
+notebook==7.0.6
+ipykernel==6.27.1
+
+# API & HTTP Handling
+requests==2.31.0
+
+# Data Validation & Parsing
+python-dotenv==1.0.0
+
+# Testing (optional but recommended)
+pytest==7.4.3
+pytest-flask==1.3.0
+
+# Code Quality (optional)
+black==23.12.1
+flake8==6.1.0
+
+# Performance Monitoring (optional)
+gunicorn==21.2.0
+
+# Additional Utilities
+click==8.1.7
+colorama==0.4.6
