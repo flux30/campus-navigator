@@ -1,4 +1,4 @@
-# 🎯 Intelligent Campus Assistant — Path Optimization System
+# Intelligent Campus Assistant — Path Optimization System
 
 **AI-powered campus navigation using A*, BFS, and DFS algorithms with real-time dynamic reasoning**
 
@@ -7,6 +7,8 @@
 [![Flask](https://img.shields.io/badge/Flask-3.0+-green?style=flat-square&logo=flask)](https://flask.palletsprojects.com)
 [![JavaScript](https://img.shields.io/badge/JavaScript-ES6+-yellow?style=flat-square&logo=javascript)](https://developer.mozilla.org/en-US/docs/Web/JavaScript)
 [![License](https://img.shields.io/badge/License-MIT-blue?style=flat-square)](LICENSE)
+
+<img width="1476" height="759" alt="image" src="https://github.com/user-attachments/assets/2a7c81a9-a1d6-4c32-a43d-b6a4b3f8d9e7" />
 
 ## Overview
 
@@ -29,7 +31,7 @@ Campus Navigator implements a graph-based pathfinding solution utilizing A*, BFS
 
 ## Quick Start
 
-Clone and setup
+**Clone and setup**
 
 git clone https://github.com/flux30/campus-navigator.git
 
@@ -39,11 +41,11 @@ python -m venv venv
 
 venv\Scripts\activate
 
-Install dependencies
+**Install dependencies**
 
 pip install -r requirements.txt
 
-Run backend
+**Run backend**
 
 python backend/app.py
 
@@ -81,5 +83,3 @@ All algorithms account for environmental constraints while maintaining computati
 MIT License
 
 ---
-
-**Repository:** https://github.com/flux30/campus-navigator
