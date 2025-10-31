@@ -101,8 +101,7 @@ def log_request(method, start, goal, algorithm, path_found, cost):
 
 @app.route('/')
 def index():
-    """Serve main HTML page"""
-    return send_from_directory(app.static_folder, 'index.html')
+    return send_from_directory('../frontend', 'index.html')
 
 
 @app.route('/<path:filename>')
@@ -723,3 +722,10 @@ if __name__ == '__main__':
     DATA_DIR.mkdir(exist_ok=True)
     app.run(debug=False, host='0.0.0.0', port=5000, threaded=True)
 
+@app.route('/<path:path>')
+def serve_static(path):
+    if path.startswith('api/'):
+        # Let Flask handle API routes
+        return jsonify({'error': 'Not found'}), 404
+    # Serve static files from frontend
+    return send_from_directory('../frontend', path)

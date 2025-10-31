@@ -97,5 +97,23 @@
     "path_found": true,
     "cost": 1757.6,
     "timestamp": "2025-10-31 16:43:23.057626"
+  },
+  {
+    "method": "ASTAR",
+    "start": "Canteen",
+    "goal": "Sports Complex",
+    "algorithm": "astar",
+    "path_found": true,
+    "cost": 798.2,
+    "timestamp": "2025-10-31 17:24:11.816524"
+  },
+  {
+    "method": "BFS",
+    "start": "Canteen",
+    "goal": "Sports Complex",
+    "algorithm": "bfs",
+    "path_found": true,
+    "cost": 1834.3000000000002,
+    "timestamp": "2025-10-31 17:24:18.535190"
   }
 ]

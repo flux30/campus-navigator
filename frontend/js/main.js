@@ -3,7 +3,7 @@
  * Accurate path calculations for all algorithms
  */
 
-const API_BASE = 'http://localhost:5000/api';
+const API_BASE = '/api';
 
 const appState = {
     graph: null,
