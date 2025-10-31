@@ -8,64 +8,78 @@
 [![JavaScript](https://img.shields.io/badge/JavaScript-ES6+-yellow?style=flat-square&logo=javascript)](https://developer.mozilla.org/en-US/docs/Web/JavaScript)
 [![License](https://img.shields.io/badge/License-MIT-blue?style=flat-square)](LICENSE)
 
-## 🚀 Live Demo
+## Overview
 
-- **Frontend**: [Deploy URL Here]
-- **API**: [API URL Here]
+Campus Navigator implements a graph-based pathfinding solution utilizing A*, BFS, and DFS algorithms with dynamic cost adjustment mechanisms. The system evaluates multiple environmental parameters to determine optimal routing while providing explainable recommendations for each path selection.
 
-## 📋 Table of Contents
+**Core Capabilities:**
+- Dynamic cost calculation incorporating crowd density, weather multipliers, and event-based penalties
+- Real-time pathfinding with intermediate waypoint support
+- Multi-algorithm comparison (A*, BFS, DFS)
+- Interactive canvas-based visualization
+- Comprehensive route metrics and safety scoring
 
-- [Overview](#overview)
-- [Features](#features)
-- [Quick Start](#quick-start)
-- [Local Development](#local-development)
-- [Deployment](#deployment)
-- [Architecture](#architecture)
-- [API Documentation](#api-documentation)
-- [Contributing](#contributing)
-- [License](#license)
+## Technology Stack
 
-## 🌟 Overview
+**Backend:** Python 3.9+, Flask, NetworkX, CORS
 
-Students and faculty struggle navigating university campuses efficiently, especially during peak hours, events, or bad weather. **Campus Navigator** solves this with AI-powered pathfinding that considers:
+**Frontend:** Vanilla JavaScript, HTML5 Canvas, GSAP
 
-- 🎯 **Optimal routing** using A* algorithm
-- 👥 **Real-time crowd density**
-- 🎉 **Active campus events**
-- 🌧️ **Weather conditions**
-- ⏱️ **Time-based traffic patterns**
+**Algorithms:** A* with Euclidean heuristic, Breadth-First Search, Depth-First Search
 
-## ✨ Features
+## Quick Start
 
-### 🚀 Backend
-- ✅ A* pathfinding with dynamic cost adjustment
-- ✅ BFS/DFS alternative algorithms
-- ✅ Real-time campus condition management
-- ✅ Intelligent reasoning and explanations
-- ✅ REST API with CORS support
-- ✅ Request logging and analytics
+Clone and setup
 
-### 🎨 Frontend
-- ✅ Premium dark theme (Spotify-style)
-- ✅ Interactive canvas visualization
-- ✅ Real-time path highlighting
-- ✅ Responsive design (desktop/tablet/mobile)
-- ✅ Intermediate points support
-- ✅ ETA and accurate metrics
+git clone https://github.com/flux30/campus-navigator.git
 
-### 🧠 AI & Reasoning
-- ✅ Multi-factor analysis
-- ✅ Explainable recommendations
-- ✅ Safety scoring
-- ✅ Travel time estimation
-- ✅ Comprehensive path metrics
+cd campus-navigator
 
-## 🚀 Quick Start (Local Development)
+python -m venv venv
 
-### Prerequisites
+venv\Scripts\activate
+
+Install dependencies
+
+pip install -r requirements.txt
+
+Run backend
+
+python backend/app.py
+
+## Algorithm Implementation
+
+The A* implementation utilizes Euclidean distance as an admissible heuristic while maintaining a priority queue for optimal node selection. Cost evaluation incorporates dynamic factors:
+
+Adjusted Cost = Base Distance × Crowd Factor × Weather Multiplier × (1 + Event Penalty)
+
+All algorithms account for environmental constraints while maintaining computational efficiency across graph traversals.
+
+## API Endpoints
+
+- `GET /api/graph` - Retrieve campus topology and current factors
+- `POST /api/find_path` - Execute pathfinding with dynamic cost evaluation
+- `GET /api/locations` - List available campus locations
+- `GET /api/health` - Service health verification
+
+## Features
+
+- **Real-time Environmental Integration**: Live crowd metrics, weather adaptation, event awareness
+- **Explainable Routing**: Detailed reasoning for each path recommendation
+- **Interactive Visualization**: Canvas-based graph rendering with animated path highlighting
+- **Comparative Analysis**: Side-by-side algorithm performance metrics
+- **Flexible Routing**: Support for intermediate waypoints and alternative path exploration
+
+## Requirements
+
 - Python 3.9+
-- Git
-- Modern web browser
+- Modern web browser with Canvas support
+- NetworkX, Flask, NumPy, Pandas
 
-### Setup (5 minutes)
+## License
 
+MIT License
+
+---
+
+**Repository:** https://github.com/flux30/campus-navigator
